@@ -18,7 +18,7 @@ This project showcases a professional portfolio-style design — perfect for dev
 ![Desktop View](./images/desktop.png)
 
 ### 📱 Mobile View
-![Mobile View](./images/mobile.png)
+![Mobile View](./images/mobile2.png)
 
 ---
 
